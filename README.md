@@ -63,7 +63,7 @@ It provides insights into employee salary patterns and department-level performa
 # Visualizations
 
 # 1. Monthly Salary Distribution
-![Salary Distribution](images/salary_distribution.png)
+![Salary Distribution](https://github.com/Manoj20-hub/HR-Employee-Analytics-Python/blob/main/Monthly_Salary_Distribution.png)
 
 # 2. Department-wise Average Salary
 ![Average Salary](images/department_avg_salary.png)
