@@ -66,10 +66,9 @@ It provides insights into employee salary patterns and department-level performa
 ![Salary Distribution](https://github.com/Manoj20-hub/HR-Employee-Analytics-Python/blob/main/Monthly_Salary_Distribution.png)
 
 # 2. Department-wise Average Salary
-![Average Salary](https://github.com/Manoj20-hub/HR-Employee-Analytics-Python/blob/main/Average%20Projects%20Completed.png)
+![Average Salary](https://github.com/Manoj20-hub/HR-Employee-Analytics-Python/blob/main/Department%20-%20Wise%20Average%20Salary.png)
 
 # 3. Average Projects Completed
-![Projects Completed](images/department_projects.png)
-
+![Projects Completed](https://github.com/Manoj20-hub/HR-Employee-Analytics-Python/blob/main/Average%20Projects%20Completed.png)
 
 
