@@ -60,5 +60,16 @@ HR-Employee-Analytics-Python/
 This project demonstrates practical skills in Python-based data cleaning, data preprocessing, exploratory data analysis and data visualization.
 It provides insights into employee salary patterns and department-level performance.
 
+# Visualizations
+
+# 1. Monthly Salary Distribution
+![Salary Distribution](images/salary_distribution.png)
+
+# 2. Department-wise Average Salary
+![Average Salary](images/department_avg_salary.png)
+
+# 3. Average Projects Completed
+![Projects Completed](images/department_projects.png)
+
 
 
